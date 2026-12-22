@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "machan",
+  "version": "1.0.0",
+  "name": "Machan Traps",
+  "environment": "*",
+  "entrypoints": { "main": ["com.machan.MachanMod"] },
+  "depends": { "minecraft": "1.21.1", "fabricloader": ">=0.16.0", "fabric-api": "*", "java": ">=21" }
+}
